@@ -5,7 +5,7 @@
 [![npm](https://img.shields.io/npm/v/arabic-honorific-ligatures)](https://www.npmjs.com/package/arabic-honorific-ligatures)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![License: OFL 1.1 (elongated)](https://img.shields.io/badge/License-OFL%201.1%20(elongated)-lightgrey.svg)](https://openfontlicense.org)
-[![GitHub](https://img.shields.io/badge/GitHub-baalwi--id-teal)](https://github.com/baalwi-id)
+[![GitHub](https://img.shields.io/badge/GitHub-baalwi--heritage-teal)](https://github.com/baalwi-heritage)
 
 ---
 
@@ -197,7 +197,7 @@ File names below are for the ornate style. The simplified and elongated files ad
 
 ## Contributing
 
-Found an issue or want to request a new ligature? [Open an issue](https://github.com/baalwi-id/arabic-honorific-ligatures/issues).
+Found an issue or want to request a new ligature? [Open an issue](https://github.com/baalwi-heritage/arabic-honorific-ligatures/issues).
 
 Interested in developing this artwork into a full font, or have ideas for collaboration? We'd love to hear from you. Feel free to reach out via the issues page or at info@baalwi.net.
 
@@ -212,4 +212,4 @@ Interested in developing this artwork into a full font, or have ideas for collab
 
 ---
 
-*— [@baalwi-id](https://github.com/baalwi-id) · info@baalwi.net · [baalwi.net](https://baalwi.net)*
+*— [@baalwi-heritage](https://github.com/baalwi-heritage) · info@baalwi.net · [baalwi.net](https://baalwi.net)*
