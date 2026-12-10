@@ -1,6 +1,6 @@
 # arabic-honorific-ligatures
 
-> SVG artwork for 62 Arabic Islamic honorific ligatures in three styles—ornate, simplified and elongated—freely available for use in any digital or print project.
+> SVG artwork for 63 Arabic Islamic honorific ligatures in three styles—ornate, simplified and elongated—freely available for use in any digital or print project.
 
 [![npm](https://img.shields.io/npm/v/arabic-honorific-ligatures)](https://www.npmjs.com/package/arabic-honorific-ligatures)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
@@ -27,7 +27,7 @@ Each glyph is available in three styles:
 
 - **Ornate** (`svg/ornate/`)—the original calligraphic form, with full ornamental strokes and diacritics (harakat), as described above.
 - **Simplified** (`svg/simplified/`, filenames prefixed `smp-`)—the same ligature with diacritics and ornamental marks removed, leaving only the base letterforms. Intended for small sizes or contexts where the ornate style's fine detail becomes hard to discern.
-- **Elongated** (`svg/elongated/`, filenames prefixed `elg-`)—the phrase written on a single baseline with extended letter joins (kashida), fully vocalised, in the Naskh of the Madinah Mushaf (Shaykh ʿUthmān Ṭāhā). Composed from DigitalKhatt New Madina; licensed under OFL 1.1. ṣallallāhu ʿalayhi wa sallam has one elongated form (`elg-sal-sallallahu-alayhi-wa-sallam.svg`) rather than the rounded/square pair, so this style has 61 glyphs.
+- **Elongated** (`svg/elongated/`, filenames prefixed `elg-`)—the phrase written on a single baseline with extended letter joins (kashida), fully vocalised, in the Naskh of the Madinah Mushaf (Shaykh ʿUthmān Ṭāhā). Composed from DigitalKhatt New Madina; licensed under OFL 1.1. ṣallallāhu ʿalayhi wa sallam has one elongated form (`elg-sal-sallallahu-alayhi-wa-sallam.svg`) rather than the rounded/square pair, so this style has 62 glyphs.
 
 The elongated glyphs are scaled so that their dots (nuqṭa) match the dot size of the ornate style, which keeps the three styles visually comparable when placed side by side.
 
@@ -87,10 +87,13 @@ File names below are for the ornate style. The simplified and elongated files ad
 
 | File | Arabic | Transliteration | USV |
 |------|--------|----------------|-----|
-| sal-sallallahu-alayhi-wa-ala-alih.svg | صلى الله عليه وعلى آله | ṣallallāhu ‘alayhi wa ‘alā ālih | FD46 |
-| sal-sallallahu-alayhi-wa-ala-alihi-wa-sallam.svg | صلى الله عليه وعلى آله وسلم | ṣallallāhu ‘alayhi wa ‘alā ālihi wa sallam | FD4C |
+| sal-sallallahu-alayhi-wa-ala-alih.svg | صلى الله عليه وعلى آله | ṣallallāhu ‘alayhi wa ‘alā ālih | FD46 ¹ |
+| sal-sallallahu-alayhi-wa-ala-alihi-wa-sallam.svg | صلى الله عليه وعلى آله وسلم | ṣallallāhu ‘alayhi wa ‘alā ālihi wa sallam | FDCC |
+| sal-sallallahu-alayhi-wa-alihi-wa-sallam.svg | صلى الله عليه وآله وسلم | ṣallallāhu ‘alayhi wa ālihi wa sallam | FD4C |
 | sal-sallallahu-alayhi-wa-sallam-rounded.svg | صلى الله عليه وسلم | ṣallallāhu ‘alayhi wa sallam (rounded) | FDFA |
 | sal-sallallahu-alayhi-wa-sallam-square.svg | صلى الله عليه وسلم | ṣallallāhu ‘alayhi wa sallam (square) | FDFA |
+
+¹ U+FD46 is named *ṣallallāhu ‘alayhi wa-ālih* in Unicode, without *‘alā*. This collection draws it with «على» on purpose, following the usage of Ahl al-Sunnah wa al-Jamā‘ah.
 
 ### slt—As-Salatu was-Salam
 
@@ -192,6 +195,15 @@ File names below are for the ornate style. The simplified and elongated files ad
 > **Note on USV:** Unicode Scalar Values listed above are based on the honorific encoding in [Scheherazade New](https://software.sil.org/scheherazade/honorifics/) and the [Unicode Arabic Honorifics proposal](https://www.unicode.org/L2/L2019/19289r-arabic-honorifics.pdf). Some glyphs use codepoints from the Arabic Extended-C block (U+10ED0–U+10EFF), added in Unicode 15.1. Glyphs marked `—` do not yet have assigned Unicode codepoints and are candidates for Private Use Area (PUA) encoding. A proposal to contribute this artwork to Scheherazade New has been submitted—see [issue #15](https://github.com/silnrsi/font-scheherazade/issues/15).
 
 > **Note on ta'ala (تعالى) variants:** phrases that differ from an existing entry only by inserting "ta'ala" (e.g. *sallallāhu ta'ālā 'alayhi wa sallam* vs. the included *sallallāhu 'alayhi wa sallam*) are intentionally not included as separate glyphs—they don't carry a meaningfully different sense from the base form. This applies even where Unicode has assigned a separate codepoint for the ta'ala variant (e.g. U+FBD0).
+
+---
+
+## Changes in v1.5.0
+
+- **New: U+FDCC** «صلى الله عليه وعلى آله وسلم» (Unicode 17) in all three styles. It takes the file name `sal-sallallahu-alayhi-wa-ala-alihi-wa-sallam.svg` (with `smp-` and `elg-` variants), which now matches its wording.
+- **U+FD4C** «صلى الله عليه وآله وسلم» moves to `sal-sallallahu-alayhi-wa-alihi-wa-sallam.svg` (with `smp-` and `elg-` variants). Earlier versions listed it under the `wa-ala-alihi` name, although the ornate and simplified drawings never contained «على». Those two drawings are unchanged; only their file names moved.
+- **Elongated:** the drawing previously published as `elg-sal-sallallahu-alayhi-wa-ala-alihi-wa-sallam.svg` does contain «على», so it stays under that name and is now the U+FDCC form. U+FD4C gets a new elongated drawing without «على».
+- If you used the old `wa-ala-alihi-wa-sallam` files for U+FD4C, switch to the `wa-alihi-wa-sallam` files.
 
 ---
 
