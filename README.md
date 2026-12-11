@@ -198,6 +198,10 @@ File names below are for the ornate style. The simplified and elongated files ad
 
 ---
 
+## Changes in v1.5.1
+
+- **U+FDCC** ornate and simplified: redrawn with a new arrangement. «وعلى» now stands on its own in the middle line, and «آله وسلم» forms the base. File names are unchanged; the elongated form is unchanged.
+
 ## Changes in v1.5.0
 
 - **New: U+FDCC** «صلى الله عليه وعلى آله وسلم» (Unicode 17) in all three styles. It takes the file name `sal-sallallahu-alayhi-wa-ala-alihi-wa-sallam.svg` (with `smp-` and `elg-` variants), which now matches its wording.
